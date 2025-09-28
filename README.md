@@ -1,0 +1,1 @@
+This is the initial project for the Odin Project where I'm building an html file to test out my skills.
